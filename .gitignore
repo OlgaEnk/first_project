@@ -1,9 +1,10 @@
 # Виртуальное окружение
 env/
 venv/
+my_venv/
 *.env
 *.pyenv
-
+test_env/
 # Файлы для кеширования
 __pycache__/
 *.py[cod]
